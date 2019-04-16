@@ -31,5 +31,5 @@ or
 # Results
 
 The script will produce plots similar to those:
-![](http://home.fnal.gov/~hschulz/supercool-20-mad.pdf)
-![](http://home.fnal.gov/~hschulz/toy6_summary.pdf)
+![](http://home.fnal.gov/~hschulz/supercool-20-mad.png-000001.png)
+![](http://home.fnal.gov/~hschulz/toy6_summary.png-000001.png)
