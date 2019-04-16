@@ -26,5 +26,5 @@ Check out repo and do
 or
 
 `mpirun -np 8 tuning-toy --plottoy -n 1000 -c mad -t 68.8`
-`
+
 
