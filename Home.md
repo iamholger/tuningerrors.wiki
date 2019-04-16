@@ -28,3 +28,8 @@ or
 `mpirun -np 8 tuning-toy --plottoy -n 1000 -c mad -t 68.8`
 
 
+# Results
+
+The script will produce plots similar to those:
+![](http://home.fnal.gov/~hschulz/supercool-20-mad.pdf)
+![](http://home.fnal.gov/~hschulz/toy6_summary.pdf)
