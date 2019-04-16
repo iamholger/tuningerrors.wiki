@@ -15,14 +15,16 @@ The parameterisation code currently used for fun is here:
 `pip3 install . --user`
 
 # Installation
-Check out repo and to
+Check out repo and do
+
 `pip3 install . --user`
 
 # Running the toy
 
-`tuning-toy -p -n 100`
+`tuning-toy --plottoy -n 100`
 
 or
 
-`mpirun -np 8 tuning-toy -p -n 1000`
+`mpirun -np 8 tuning-toy --plottoy -n 1000 -c mad -t 68.8`
 `
+
