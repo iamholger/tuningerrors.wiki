@@ -7,8 +7,11 @@ Most dependcies should be gathered by setup.py.
 The parameterisation code currently used for fun is here:
 
 `wget https://bitbucket.org/iamholger/pyrapp/downloads/pyrapp-0.6.5.tar.gz
+
 tar xzf pyrapp-0.6.5.tar.gz
+
 cd pyrapp-0.6.5
+
 pip3 install . --user
 `
 
